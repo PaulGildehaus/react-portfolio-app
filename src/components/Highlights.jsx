@@ -8,6 +8,29 @@ export default class Highlights extends Component {
           <h2 className='section-head'>Career Highlights</h2>
           <div className="sm:flex-row gap-10 mt-11">
             <div className="resume-item mb-4">
+              <span className="date"> August 2025 - Current </span>
+              <h3 className='highlight-head'>Software Engineer</h3>
+              <p className='highlight-body'>
+                Utilizing low-code development systems and new technologies, such as LLMs, 
+                to create value at fast speeds and affordable prices. Have built multiple web & mobile 
+                applications, client workflows, software CI/CD lifecycles, and more through consultations.
+              </p>
+              <span className="school">Lonocode</span>
+            </div>
+            <div className="resume-item mb-4">
+              <span className="date"> April 2024 - January 2025 </span>
+              <h3 className='highlight-head'>AI Prompt Engineering</h3>
+              <p className='highlight-body'>
+                Trained large language models to be more accurate when generating both 
+                natural language and technical specific responses. I developed and optimized 
+                hundreds of test cases, coding solutions, and natural language comprehension. 
+                In addition, I analyzed over 1000 prompts' natural-language structure 
+                generation, correcting and tweaking the results for significant increase
+                in human understanding and consistency.
+              </p>
+              <span className="school">Outlier AI</span>
+            </div>
+            <div className="resume-item mb-4">
               <span className="date"> June 2021 - February 2024 </span>
               <h3 className='highlight-head'>CLI Engineering</h3>
               <p className='highlight-body'>

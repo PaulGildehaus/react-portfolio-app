@@ -10,10 +10,10 @@ export default class Skills extends Component {
             <p>VBScript</p>
             <p>Java</p>
             <p>C#</p>
-            <p>C</p>
+            <p>LLMs</p>
             <p>Node.js</p>
             <p>.NET</p>
-            <p>Laravel</p>
+            <p>Lowcode</p>
           </div>
 
           <div className='flex justify-between mt-4 w-full skills'>

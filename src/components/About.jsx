@@ -7,7 +7,24 @@ export default class About extends Component {
         <div className="container m-auto px-4">
           <h2 className="section-head">About Me</h2>
           <div className="about relative before:absolute before:top-0 before:left-16 before:rounded-full before:bottom-10 sm:before:bottom-2 before:w-1 before:bg-gray-500">
-          <div className='mt-8'>
+            <div className='mt-8'>
+              <h3 className="absolute left-0 text-lg font-semibold">2026</h3>
+              <p>
+                Consulting for numerous clients to build and/or improve their apps, workflows, lifecycles and more.
+                Learning and implementing cutting-edge technologies such as AI agents and lowcode solutions to keep
+                costs low and product turnaround fast.
+              </p>
+            </div>
+            
+            <div className='mt-20'>
+              <h3 className="absolute left-0 text-lg font-semibold">2025</h3>
+              <p>
+                Left Outlier AI for personal and professional improvement. Took numerous courses on cloud
+                computing and AI. Achieved AWS Developer Certification and started a new role at Lonocode.
+              </p>
+            </div>
+            
+            <div className='mt-20'>
               <h3 className="absolute left-0 text-lg font-semibold">2024</h3>
               <p>
                 Left More Vang and started a new contracting position at an AI training company named 
